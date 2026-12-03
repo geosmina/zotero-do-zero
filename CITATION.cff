@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Se você usar ou adaptar este material, cite como abaixo."
+title: "Zotero do Zero: organizando o caos acadêmico (e outras coisas mais)"
+abstract: "Materiais da oficina sobre gestão de referências e leitura crítica no Zotero, com o sistema de Anotação Cromática Estruturada (ACE): apostila, guia do participante, slides, ficha de fichamento e kit de instalação."
+type: generic
+authors:
+  - family-names: "Pontes"
+    given-names: "Robert de Amorim"
+    orcid: "https://orcid.org/0009-0005-6606-7755"
+    affiliation: "Instituto Federal de Mato Grosso (IFMT) — ProfEPT"
+    email: "robert.pontes@ifmt.edu.br"
+version: "2.0.0"
+date-released: "2026-12-03"
+license: "CC-BY-NC-SA-4.0"
+doi: "10.5281/zenodo.24800531"
+repository-code: "https://github.com/geosmina/zotero-do-zero"
+keywords:
+  - Zotero
+  - gestão de referências
+  - letramento informacional
+  - anotação cromática
+  - educação profissional e tecnológica
